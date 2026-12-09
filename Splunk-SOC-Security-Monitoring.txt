@@ -1,0 +1,16 @@
+Splunk-SOC-Security-Monitoring/
+├── README.md
+├── dashboard/
+│   └── soc_dashboard.xml
+├── queries/
+│   ├── failed_logins.spl
+│   ├── successful_logins.spl
+│   ├── brute_force_detection.spl
+│   ├── account_lockouts.spl
+│   └── login_trends.spl
+├── configuration/
+│   └── inputs.conf
+├── reports/
+│   └── incident_report.md
+└── screenshots/
+    └── README.md
